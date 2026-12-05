@@ -2,7 +2,7 @@
  "queue": {
   "0001493152-26-055119": {
    "accession": "0001493152-26-055119",
-   "attempts": 4,
+   "attempts": 5,
    "cik": 1703073,
    "form": "10-Q",
    "name": "VIVIC CORP.",
@@ -10,7 +10,7 @@
   },
   "0001493152-26-055234": {
    "accession": "0001493152-26-055234",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1011060,
    "form": "10-Q",
    "name": "Nordicus Partners Corp",
@@ -18,7 +18,7 @@
   },
   "0001493152-26-055293": {
    "accession": "0001493152-26-055293",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1872292,
    "form": "10-Q",
    "name": "Rainmaker Worldwide Inc.",
@@ -26,7 +26,7 @@
   },
   "0001493152-26-055444": {
    "accession": "0001493152-26-055444",
-   "attempts": 1,
+   "attempts": 2,
    "cik": 1263364,
    "form": "10-Q",
    "name": "Idaho Copper Corp",
