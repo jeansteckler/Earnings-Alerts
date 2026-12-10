@@ -2,55 +2,31 @@
  "queue": {
   "0000730263-26-000037": {
    "accession": "0000730263-26-000037",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 730263,
    "form": "10-Q",
    "name": "THOR INDUSTRIES INC",
    "updated": "2026-12-08T06:33:06-05:00"
   },
-  "0000745732-26-000050": {
-   "accession": "0000745732-26-000050",
-   "attempts": 5,
-   "cik": 745732,
-   "form": "10-Q",
-   "name": "ROSS STORES, INC.",
-   "updated": "2026-12-07T16:43:33-05:00"
-  },
   "0000746598-26-000062": {
    "accession": "0000746598-26-000062",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 746598,
    "form": "10-Q",
    "name": "BRADY CORP",
    "updated": "2026-12-08T07:17:51-05:00"
   },
-  "0001193125-26-489707": {
-   "accession": "0001193125-26-489707",
-   "attempts": 5,
-   "cik": 1002590,
-   "form": "10-K",
-   "name": "STAR GROUP, L.P.",
-   "updated": "2026-12-07T16:15:54-05:00"
-  },
   "0001193125-26-490027": {
    "accession": "0001193125-26-490027",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 2143673,
    "form": "10-Q",
    "name": "Uranium Royalty Corp.",
    "updated": "2026-12-07T20:26:47-05:00"
   },
-  "0001213900-26-127186": {
-   "accession": "0001213900-26-127186",
-   "attempts": 5,
-   "cik": 1546652,
-   "form": "10-Q",
-   "name": "VanEck Merk Gold ETF",
-   "updated": "2026-12-07T14:00:08-05:00"
-  },
   "0001213900-26-127325": {
    "accession": "0001213900-26-127325",
-   "attempts": 4,
+   "attempts": 5,
    "cik": 1999261,
    "form": "10-K",
    "name": "TEG OVERSEAS, INC.",
@@ -58,55 +34,23 @@
   },
   "0001437749-26-039188": {
    "accession": "0001437749-26-039188",
-   "attempts": 1,
+   "attempts": 2,
    "cik": 863894,
    "form": "10-K",
    "name": "VERU INC.",
    "updated": "2026-12-09T07:55:16-05:00"
   },
-  "0001493152-26-055535": {
-   "accession": "0001493152-26-055535",
-   "attempts": 5,
-   "cik": 1873213,
-   "form": "10-Q",
-   "name": "Birdie Win Corp",
-   "updated": "2026-12-07T09:30:27-05:00"
-  },
   "0001493152-26-055798": {
    "accession": "0001493152-26-055798",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1172178,
    "form": "10-Q",
    "name": "LIBERTY STAR URANIUM & METALS CORP.",
    "updated": "2026-12-08T10:24:50-05:00"
   },
-  "0001628280-26-077668": {
-   "accession": "0001628280-26-077668",
-   "attempts": 5,
-   "cik": 751365,
-   "form": "10-Q",
-   "name": "VIRCO MFG CORPORATION",
-   "updated": "2026-12-07T14:28:28-05:00"
-  },
-  "0001628280-26-077703": {
-   "accession": "0001628280-26-077703",
-   "attempts": 5,
-   "cik": 74046,
-   "form": "10-Q",
-   "name": "Oil-Dri Corp of America",
-   "updated": "2026-12-07T16:08:54-05:00"
-  },
-  "0001628280-26-077730": {
-   "accession": "0001628280-26-077730",
-   "attempts": 5,
-   "cik": 2062583,
-   "form": "10-Q",
-   "name": "MiniMed Group, Inc.",
-   "updated": "2026-12-07T16:24:46-05:00"
-  },
   "0001628280-26-077812": {
    "accession": "0001628280-26-077812",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1614178,
    "form": "10-Q",
    "name": "Yext, Inc.",
@@ -114,7 +58,7 @@
   },
   "0001856525-26-000100": {
    "accession": "0001856525-26-000100",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1856525,
    "form": "10-Q",
    "name": "Core & Main, Inc.",
@@ -136,9 +80,11 @@
   "0000047217-26-000057": "2026-12-05",
   "0000048465-26-000071": "2026-12-04",
   "0000050493-26-000023": "2026-11-25",
+  "0000056679-26-000045": "2026-12-10",
   "0000056978-26-000040": "2026-11-19",
   "0000060667-26-000130": "2026-11-25",
   "0000063296-26-000154": "2026-11-30",
+  "0000065270-26-000071": "2026-12-10",
   "0000067215-26-000050": "2026-11-25",
   "0000070145-26-000042": "2026-11-20",
   "0000078239-26-000069": "2026-12-04",
@@ -146,12 +92,12 @@
   "0000091419-26-000111": "2026-11-25",
   "0000103595-26-000022": "2026-12-03",
   "0000104169-26-000174": "2026-11-30",
-  "0000109177-26-000044": "2026-11-18",
   "0000109198-26-000062": "2026-12-02",
   "0000356309-26-000040": "2026-11-19",
   "0000701985-26-000033": "2026-11-19",
   "0000719955-26-000248": "2026-11-25",
   "0000720005-26-000086": "2026-11-25",
+  "0000720500-26-000015": "2026-12-10",
   "0000726865-26-001132": "2026-11-20",
   "0000726958-26-000094": "2026-12-09",
   "0000730263-26-000037": "2026-12-08",
@@ -160,11 +106,11 @@
   "0000764478-26-000049": "2026-12-03",
   "0000769397-26-000071": "2026-11-25",
   "0000785786-26-000067": "2026-11-19",
+  "0000807882-26-000110": "2026-12-10",
+  "0000812011-26-000181": "2026-12-10",
   "0000825542-26-000066": "2026-11-24",
   "0000832988-26-000291": "2026-12-03",
   "0000854775-26-000031": "2026-11-20",
-  "0000868857-26-000026": "2026-11-18",
-  "0000882184-26-000157": "2026-11-18",
   "0000884614-26-000070": "2026-11-20",
   "0000887733-26-000027": "2026-11-25",
   "0000896878-26-000045": "2026-11-20",
@@ -178,6 +124,7 @@
   "0001018840-26-000058": "2026-12-05",
   "0001020859-26-000039": "2026-12-09",
   "0001032220-26-000056": "2026-11-19",
+  "0001045810-26-000101": "2026-12-10",
   "0001048268-26-000175": "2026-11-20",
   "0001062993-26-006221": "2026-11-23",
   "0001062993-26-006261": "2026-11-25",
@@ -191,13 +138,6 @@
   "0001096906-26-001885": "2026-11-24",
   "0001096906-26-001886": "2026-11-24",
   "0001096906-26-001910": "2026-11-28",
-  "0001104659-26-129357": "2026-11-18",
-  "0001104659-26-129592": "2026-11-18",
-  "0001104659-26-129690": "2026-11-18",
-  "0001104659-26-129700": "2026-11-18",
-  "0001104659-26-129732": "2026-11-18",
-  "0001104659-26-129771": "2026-11-18",
-  "0001104659-26-129789": "2026-11-18",
   "0001104659-26-129935": "2026-11-19",
   "0001104659-26-130661": "2026-11-21",
   "0001104659-26-130685": "2026-11-21",
@@ -216,6 +156,7 @@
   "0001104659-26-134346": "2026-12-04",
   "0001104659-26-135593": "2026-12-09",
   "0001104659-26-135657": "2026-12-09",
+  "0001104659-26-136000": "2026-12-10",
   "0001108524-26-000260": "2026-12-03",
   "0001140361-26-045710": "2026-11-25",
   "0001140859-26-000044": "2026-11-25",
@@ -228,7 +169,6 @@
   "0001185185-26-005654": "2026-11-28",
   "0001185185-26-005689": "2026-11-30",
   "0001185185-26-005757": "2026-12-04",
-  "0001193125-26-466170": "2026-11-18",
   "0001193125-26-467388": "2026-11-19",
   "0001193125-26-468147": "2026-11-19",
   "0001193125-26-468267": "2026-11-19",
@@ -264,8 +204,10 @@
   "0001193125-26-490027": "2026-12-08",
   "0001193125-26-491007": "2026-12-09",
   "0001193125-26-491062": "2026-12-09",
-  "0001213900-26-121558": "2026-11-18",
-  "0001213900-26-121812": "2026-11-18",
+  "0001193125-26-492038": "2026-12-10",
+  "0001193125-26-492070": "2026-12-10",
+  "0001193125-26-492085": "2026-12-10",
+  "0001193125-26-492197": "2026-12-10",
   "0001213900-26-121886": "2026-11-19",
   "0001213900-26-121892": "2026-11-19",
   "0001213900-26-121972": "2026-11-19",
@@ -290,17 +232,16 @@
   "0001213900-26-127694": "2026-12-09",
   "0001214659-26-014565": "2026-11-19",
   "0001214659-26-015109": "2026-12-05",
+  "0001214659-26-015286": "2026-12-10",
   "0001227654-26-000098": "2026-11-25",
   "0001261333-26-000112": "2026-12-05",
   "0001261654-26-000024": "2026-11-30",
-  "0001314727-26-000113": "2026-11-18",
   "0001319161-26-000042": "2026-11-19",
   "0001319947-26-000057": "2026-12-09",
   "0001326380-26-000075": "2026-12-09",
   "0001327567-26-000033": "2026-11-19",
   "0001327688-26-000025": "2026-12-05",
   "0001327811-26-000058": "2026-11-25",
-  "0001350593-26-000050": "2026-11-18",
   "0001380106-26-000120": "2026-11-20",
   "0001381668-26-000050": "2026-11-25",
   "0001393052-26-000050": "2026-12-05",
@@ -308,9 +249,6 @@
   "0001400253-26-000045": "2026-11-20",
   "0001412408-26-000276": "2026-12-04",
   "0001428336-26-000049": "2026-12-02",
-  "0001437749-26-037514": "2026-11-18",
-  "0001437749-26-037540": "2026-11-18",
-  "0001437749-26-037564": "2026-11-18",
   "0001437749-26-037860": "2026-11-20",
   "0001437749-26-037884": "2026-11-20",
   "0001437749-26-037901": "2026-11-21",
@@ -325,7 +263,11 @@
   "0001437749-26-038558": "2026-12-02",
   "0001437749-26-038672": "2026-12-03",
   "0001437749-26-039188": "2026-12-09",
-  "0001477932-26-007139": "2026-11-18",
+  "0001437749-26-039245": "2026-12-10",
+  "0001437749-26-039249": "2026-12-10",
+  "0001437749-26-039250": "2026-12-10",
+  "0001437749-26-039257": "2026-12-10",
+  "0001474432-26-000114": "2026-12-10",
   "0001477932-26-007168": "2026-11-19",
   "0001477932-26-007192": "2026-11-20",
   "0001477932-26-007203": "2026-11-20",
@@ -338,9 +280,8 @@
   "0001477932-26-007420": "2026-12-05",
   "0001477932-26-007465": "2026-12-09",
   "0001477932-26-007476": "2026-12-09",
+  "0001477932-26-007483": "2026-12-10",
   "0001490906-26-000039": "2026-11-25",
-  "0001493152-26-052943": "2026-11-18",
-  "0001493152-26-053069": "2026-11-18",
   "0001493152-26-053104": "2026-11-19",
   "0001493152-26-053141": "2026-11-19",
   "0001493152-26-053207": "2026-11-19",
@@ -415,10 +356,6 @@
   "0001585521-26-000173": "2026-11-25",
   "0001589526-26-000070": "2026-12-03",
   "0001605888-26-000062": "2026-11-23",
-  "0001628280-26-074590": "2026-11-18",
-  "0001628280-26-074699": "2026-11-18",
-  "0001628280-26-074759": "2026-11-18",
-  "0001628280-26-074840": "2026-11-18",
   "0001628280-26-075072": "2026-11-19",
   "0001628280-26-075202": "2026-11-20",
   "0001628280-26-075287": "2026-11-21",
@@ -451,6 +388,8 @@
   "0001628280-26-078025": "2026-12-09",
   "0001628280-26-078033": "2026-12-09",
   "0001628280-26-078071": "2026-12-09",
+  "0001628280-26-078195": "2026-12-10",
+  "0001628280-26-078198": "2026-12-10",
   "0001634117-26-000126": "2026-12-09",
   "0001638826-26-000128": "2026-12-09",
   "0001640147-26-000051": "2026-12-05",
@@ -482,7 +421,6 @@
   "0001731122-26-001489": "2026-11-25",
   "0001734722-26-000058": "2026-12-09",
   "0001753926-26-002217": "2026-11-21",
-  "0001772016-26-000027": "2026-11-18",
   "0001808997-26-000061": "2026-12-03",
   "0001809519-26-000230": "2026-11-25",
   "0001817358-26-000162": "2026-12-09",
@@ -501,6 +439,7 @@
   "0001930087-26-000131": "2026-11-20",
   "0001943896-26-000068": "2026-12-03",
   "0001952670-26-000024": "2026-11-21",
+  "0002030781-26-000023": "2026-12-10",
   "0002082557-26-000081": "2026-12-03",
   "0002082559-26-000107": "2026-12-03",
   "0002122354-26-000001": "2026-12-05",
@@ -511,1187 +450,1187 @@
  "watch": {
   "AAOI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "APPLIED OPTOELECTRONICS, INC."
   },
   "ACAD": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ACADIA PHARMACEUTICALS INC"
   },
   "ACDC": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ProFrac Holding Corp."
   },
   "AEIS": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ADVANCED ENERGY INDUSTRIES INC"
   },
   "AES": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AES CORP"
   },
   "AFG": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AMERICAN FINANCIAL GROUP INC"
   },
   "AGIO": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AGIOS PHARMACEUTICALS, INC."
   },
   "AHR": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "American Healthcare REIT, Inc."
   },
   "AIG": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AMERICAN INTERNATIONAL GROUP, INC."
   },
   "AII": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "American Integrity Insurance Group, Inc."
   },
   "AIRT": {
    "flagged": "2026-11-14",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AIR T INC"
   },
   "ALEC": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Alector, Inc."
   },
   "ALGT": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Allegiant Travel CO"
   },
   "ALK": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ALASKA AIR GROUP, INC."
   },
   "ALMR": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Alamar Biosciences, Inc."
   },
   "ALX": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ALEXANDERS INC"
   },
   "AMC": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AMC ENTERTAINMENT HOLDINGS, INC."
   },
   "AMD": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ADVANCED MICRO DEVICES INC"
   },
   "AMPX": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Amprius Technologies, Inc."
   },
   "AMTX": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AEMETIS, INC"
   },
   "ANET": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Arista Networks, Inc."
   },
   "ANGX": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Angel Studios, Inc."
   },
   "APD": {
    "flagged": "2026-11-19",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Air Products & Chemicals, Inc."
   },
   "APP": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AppLovin Corp"
   },
   "ATRO": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ASTRONICS CORP"
   },
   "AUTL": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Autolus Therapeutics plc"
   },
   "AVEX": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AEVEX Corp."
   },
   "AVT": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AVNET INC"
   },
   "AXSM": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Axsome Therapeutics, Inc."
   },
   "AXTI": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AXT INC"
   },
   "BALL": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "BALL Corp"
   },
   "BKV": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "BKV Corp"
   },
   "BMNR": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "BITMINE IMMERSION TECHNOLOGIES, INC."
   },
   "BMRN": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "BIOMARIN PHARMACEUTICAL INC"
   },
   "BRUN": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Boost Run Inc."
   },
   "BUR": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Burford Capital Ltd"
   },
   "CASY": {
    "flagged": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CASEYS GENERAL STORES INC"
   },
   "CAT": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CATERPILLAR INC"
   },
   "CAVA": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CAVA GROUP, INC."
   },
   "CDRE": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Cadre Holdings, Inc."
   },
   "CDW": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CDW Corp"
   },
   "CENX": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CENTURY ALUMINUM CO"
   },
   "CHRD": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Chord Energy Corp"
   },
   "CHYM": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Chime Financial, Inc."
   },
   "CMI": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CUMMINS INC"
   },
   "CMRF": {
    "flagged": "2026-11-17",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CIM GROUP, INC."
   },
   "COHR": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "COHERENT CORP."
   },
   "CORT": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CORCEPT THERAPEUTICS INC"
   },
   "CORZ": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Core Scientific, Inc./tx"
   },
   "CRCL": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Circle Internet Group, Inc."
   },
   "CRM": {
    "flagged": "2026-12-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Salesforce, Inc."
   },
   "CRON": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Cronos Group Inc."
   },
   "CRWD": {
    "flagged": "2026-11-24",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CrowdStrike Holdings, Inc."
   },
   "CSCO": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CISCO SYSTEMS, INC."
   },
   "CTRI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Centuri Holdings, Inc."
   },
   "CVGI": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Commercial Vehicle Group, Inc."
   },
   "CVX": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CHEVRON CORP"
   },
   "CYTK": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "CYTOKINETICS INC"
   },
   "DCTH": {
    "flagged": "2026-11-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "DELCATH SYSTEMS, INC."
   },
   "DDOG": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Datadog, Inc."
   },
   "DIOD": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "DIODES INC /DEL/"
   },
   "DIS": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Walt Disney Co"
   },
   "DK": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Delek US Holdings, Inc."
   },
   "DOC": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "HEALTHPEAK PROPERTIES, INC."
   },
   "DPC": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "DPC Holdings PLC"
   },
   "DVN": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "DEVON ENERGY CORP/DE"
   },
   "EACO": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EACO CORP"
   },
   "EAI": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ENTERGY ARKANSAS, LLC"
   },
   "ECG": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Everus Construction Group, Inc."
   },
   "EGY": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "VAALCO ENERGY INC /DE/"
   },
   "ELF": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "e.l.f. Beauty, Inc."
   },
   "ELMT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Elmet Group Co."
   },
   "EML": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EASTERN CO"
   },
   "EOSE": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Eos Energy Enterprises, Inc."
   },
   "EQH": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Equitable Holdings, Inc."
   },
   "EROC": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ERock, Inc."
   },
   "EROK": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EagleRock Land, LLC"
   },
   "ET": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Energy Transfer LP"
   },
   "ETON": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Eton Pharmaceuticals, Inc."
   },
   "EVTC": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EVERTEC, Inc."
   },
   "EXPD": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EXPEDITORS INTERNATIONAL OF WASHINGTON INC"
   },
   "EZPW": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "EZCORP INC"
   },
   "FF": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FutureFuel Corp."
   },
   "FHTX": {
    "flagged": "2026-11-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Foghorn Therapeutics Inc."
   },
   "FIG": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Figma, Inc."
   },
   "FIP": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FTAI Infrastructure Inc."
   },
   "FLOC": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Flowco Holdings Inc."
   },
   "FLR": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FLUOR CORP"
   },
   "FN": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Fabrinet"
   },
   "FORM": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FORMFACTOR INC"
   },
   "FRD": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FRIEDMAN INDUSTRIES INC"
   },
   "FRNM": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Freenome, Inc."
   },
   "FROG": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "JFrog Ltd"
   },
   "FUBO": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "FuboTV Inc."
   },
   "GCT": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "GigaCloud Technology Inc"
   },
   "GDOT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "GREEN DOT CORP"
   },
   "GLUE": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Monte Rosa Therapeutics, Inc."
   },
   "GNK": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "GENCO SHIPPING & TRADING LTD"
   },
   "GOSS": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Gossamer Bio, Inc."
   },
   "GRNT": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Granite Ridge Resources, Inc."
   },
   "GTN": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "GRAY MEDIA, INC"
   },
   "HG": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Hamilton Insurance Group, Ltd."
   },
   "HL": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "HECLA MINING CO/DE/"
   },
   "HLIT": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "HARMONIC INC."
   },
   "HNGE": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Hinge Health, Inc."
   },
   "HNI": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "HNI CORP"
   },
   "HTFL": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Heartflow, Inc."
   },
   "IMAX": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "IMAX CORP"
   },
   "INR": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "INFINITY NATURAL RESOURCES, INC."
   },
   "INSW": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "International Seaways, Inc."
   },
   "INTT": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "INTEST CORP"
   },
   "IONQ": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "IonQ, Inc."
   },
   "IONS": {
    "flagged": "2026-11-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "IONIS PHARMACEUTICALS INC"
   },
   "IOT": {
    "flagged": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Samsara Inc."
   },
   "IOVA": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "IOVANCE BIOTHERAPEUTICS, INC."
   },
   "IPSC": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Century Therapeutics, Inc."
   },
   "IREN": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "IREN Ltd"
   },
   "ITG": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ITG, Inc./DE/"
   },
   "ITT": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ITT INC."
   },
   "JAN": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Janus Living, Inc."
   },
   "JCI": {
    "flagged": "2026-11-12",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Johnson Controls International plc"
   },
   "JHX": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "James Hardie Industries plc"
   },
   "KGS": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Kodiak Gas Services, Inc."
   },
   "KLIC": {
    "flagged": "2026-11-19",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "KULICKE & SOFFA INDUSTRIES INC"
   },
   "KMT": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "KENNAMETAL INC"
   },
   "KRMN": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Karman Holdings Inc."
   },
   "KRYS": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Krystal Biotech, Inc."
   },
   "KTOS": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC."
   },
   "KVHI": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "KVH INDUSTRIES INC \\DE\\"
   },
   "KVYO": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Klaviyo, Inc."
   },
   "LBTYA": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Liberty Global Ltd."
   },
   "LCLN": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Lincoln International, Inc."
   },
   "LIFE": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Ethos Technologies Inc."
   },
   "LITE": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Lumentum Holdings Inc."
   },
   "LLYVA": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Liberty Live Holdings, Inc."
   },
   "LNC": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "LINCOLN NATIONAL CORP"
   },
   "LOAR": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Loar Holdings Inc."
   },
   "LSCC": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "LATTICE SEMICONDUCTOR CORP"
   },
   "LUNR": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Intuitive Machines, Inc."
   },
   "LYV": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Live Nation Entertainment, Inc."
   },
   "MATX": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Matson, Inc."
   },
   "MBI": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MBIA INC"
   },
   "MBUU": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MALIBU BOATS, INC."
   },
   "MCFT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MasterCraft Boat Holdings, Inc."
   },
   "MCHP": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MICROCHIP TECHNOLOGY INC"
   },
   "MDB": {
    "flagged": "2026-12-02",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MongoDB, Inc."
   },
   "MGY": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Magnolia Oil & Gas Corp"
   },
   "MKSI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MKS INC"
   },
   "MOD": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MODINE MANUFACTURING CO"
   },
   "MPC": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Marathon Petroleum Corp"
   },
   "MRVL": {
    "flagged": "2026-12-02",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Marvell Technology, Inc."
   },
   "MSGE": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Madison Square Garden Entertainment Corp."
   },
   "MSI": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Motorola Solutions, Inc."
   },
   "MTRN": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MATERION Corp"
   },
   "MTSI": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "MACOM Technology Solutions Holdings, Inc."
   },
   "NESR": {
    "flagged": "2026-11-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "National Energy Services Reunited Corp."
   },
   "NFE": {
    "flagged": "2026-11-17",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "New Fortress Energy Inc."
   },
   "NGL": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NGL Energy Partners LP"
   },
   "NLST": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NETLIST INC"
   },
   "NMAX": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Newsmax Inc."
   },
   "NOVT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NOVANTA INC"
   },
   "NPO": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Enpro Inc."
   },
   "NRG": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NRG ENERGY, INC."
   },
   "NSIT": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "INSIGHT ENTERPRISES INC"
   },
   "NUE": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NUCOR CORP"
   },
   "NXST": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "NEXSTAR MEDIA GROUP, INC."
   },
   "OMDA": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Omada Health, Inc."
   },
   "ONC": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "BeOne Medicines Ltd."
   },
   "ONTO": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ONTO INNOVATION INC."
   },
   "PAL": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Proficient Auto Logistics, Inc"
   },
   "PAYS": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Paysign, Inc."
   },
   "PH": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Parker-Hannifin Corp"
   },
   "PHXE-P": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Phoenix Energy One, LLC"
   },
   "PKG": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "PACKAGING CORP OF AMERICA"
   },
   "PLMR": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Palomar Holdings, Inc."
   },
   "PLOW": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "DOUGLAS DYNAMICS, INC"
   },
   "PLTR": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Palantir Technologies Inc."
   },
   "PROP": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Prairie Operating Co."
   },
   "PSNL": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Personalis, Inc."
   },
   "PTGX": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Protagonist Therapeutics, Inc"
   },
   "Q": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Qnity Electronics, Inc."
   },
   "QMCO": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "QUANTUM CORP /DE/"
   },
   "QNST": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "QUINSTREET, INC"
   },
   "QXO": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "QXO, Inc."
   },
   "RCEL": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "AVITA Medical, Inc."
   },
   "RDN": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "RADIAN GROUP INC"
   },
   "RDNT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "RadNet, Inc."
   },
   "REAX": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Real REMAX Group Inc."
   },
   "REI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "RING ENERGY, INC."
   },
   "RGA": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "REINSURANCE GROUP OF AMERICA INC"
   },
   "RLGT": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "RADIANT LOGISTICS, INC"
   },
   "ROKU": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ROKU, INC"
   },
   "S": {
    "flagged": "2026-12-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SentinelOne, Inc."
   },
   "SANM": {
    "flagged": "2026-11-18",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SANMINA CORP"
   },
   "SBC": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SBC Medical Group Holdings Inc"
   },
   "SEI": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Solaris Energy Infrastructure, Inc."
   },
   "SEZL": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Sezzle Inc."
   },
   "SIF": {
    "flagged": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SIFCO INDUSTRIES INC"
   },
   "SLAB": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SILICON LABORATORIES INC."
   },
   "SMCI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Super Micro Computer, Inc."
   },
   "SMTC": {
    "flagged": "2026-11-25",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SEMTECH CORP"
   },
   "SN": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "SharkNinja, Inc."
   },
   "SNAL": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Snail, Inc."
   },
   "SNOW": {
    "flagged": "2026-12-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Snowflake Inc."
   },
   "SRTA": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Strata Critical Medical, Inc."
   },
   "STEP": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "StepStone Group Inc."
   },
   "STHO": {
    "flagged": "2026-11-07",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Star Holdings"
   },
   "SUN": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Sunoco LP"
   },
   "SYM": {
    "flagged": "2026-11-23",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Symbotic Inc."
   },
   "TIC": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "TIC Solutions, Inc."
   },
   "TLN": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Talen Energy Corp"
   },
   "TMDX": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "TransMedics Group, Inc."
   },
   "TOST": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Toast, Inc."
   },
   "TPL": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Texas Pacific Land Corp"
   },
   "TRGP": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Targa Resources Corp."
   },
   "U": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Unity Software Inc."
   },
   "UI": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Ubiquiti Inc."
   },
   "USAC": {
    "flagged": "2026-11-05",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "USA Compression Partners, LP"
   },
   "V": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "VISA INC."
   },
   "VATE": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "INNOVATE Corp."
   },
   "VIA": {
    "flagged": "2026-11-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Via Transportation, Inc."
   },
   "VIAV": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "VIAVI SOLUTIONS INC."
   },
   "VREOF": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Vireo Growth Inc."
   },
   "VSEC": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "VSE CORP"
   },
   "VSH": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "VISHAY INTERTECHNOLOGY INC"
   },
   "WAT": {
    "flagged": "2026-11-11",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "WATERS CORP /DE/"
   },
   "WAY": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Waystar Holding Corp."
   },
   "WLFC": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "WILLIS LEASE FINANCE CORP"
   },
   "WTTR": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Select Water Solutions, Inc."
   },
   "XERS": {
    "flagged": "2026-11-06",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Xeris Biopharma Holdings, Inc."
   },
   "XMTR": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Xometry, Inc."
   },
   "XNCR": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Xencor Inc"
   },
   "XOM": {
    "flagged": "2026-11-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "ExxonMobil Holdings Corp"
   },
   "YOU": {
    "flagged": "2026-11-04",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Clear Secure, Inc."
   },
   "ZARE": {
    "flagged": "2026-11-13",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Ares Real Estate Income Trust Inc."
   },
   "ZETA": {
    "flagged": "2026-11-10",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Zeta Global Holdings Corp."
   },
   "ZS": {
    "flagged": "2026-12-03",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "name": "Zscaler, Inc."
   }
  }
