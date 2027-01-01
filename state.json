@@ -2,19 +2,11 @@
  "queue": {
   "0001213900-26-134171": {
    "accession": "0001213900-26-134171",
-   "attempts": 3,
+   "attempts": 4,
    "cik": 1792941,
    "form": "10-K",
    "name": "Genvor Inc",
    "updated": "2026-12-30T18:36:05-05:00"
-  },
-  "0001376474-26-000771": {
-   "accession": "0001376474-26-000771",
-   "attempts": 5,
-   "cik": 1837774,
-   "form": "10-K",
-   "name": "Global Innovative Platforms Inc.",
-   "updated": "2026-12-30T17:12:28-05:00"
   }
  },
  "seen": {
